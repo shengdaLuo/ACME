@@ -54,14 +54,14 @@ Polyp validation uses held-out Kvasir and CVC-ClinicDB images.
 
 ### Data sources
 
-- **Fundus:** [ORIGA-light](https://doi.org/10.6084/m9.figshare.20123235), [RIGA (BinRushed and Magrabia)](https://deepblue.lib.umich.edu/data/concern/data_sets/3b591905z), [Drishti-GS](https://cvit.iiit.ac.in/projects/mip/drishti-gs/), and [REFUGE](https://refuge.grand-challenge.org/).
-- **MSCMR:** [Multi-Sequence Cardiac MR Segmentation Challenge](https://zmic.org.cn/mscmrseg/), with C0 (bSSFP) and LGE modalities.
-- **Prostate:** six-center prostate MRI data, using RUNMC as source and BIDMC, BMC, HK, I2CVB and UCL as target centers; see the [Medical Segmentation Decathlon](https://medicaldecathlon.com/) and [PROMISE12 challenge](https://promise12.grand-challenge.org/) data resources.
-- **Polyp:** the [PraNet benchmark package](https://github.com/DengPingFan/PraNet), assembled from [Kvasir-SEG](https://datasets.simula.no/kvasir-seg/) and CVC-ClinicDB for training/validation, with CVC-300, CVC-ColonDB and ETIS-LaribPolypDB as test domains.
+- **Fundus:** ORIGA-light, RIGA (BinRushed and Magrabia), Drishti-GS, and REFUGE.
+- **MSCMR:** Multi-Sequence Cardiac MR Segmentation Challenge data, with C0 (bSSFP) and LGE modalities.
+- **Prostate:** six-center prostate MRI data, using RUNMC as source and BIDMC, BMC, HK, I2CVB and UCL as target centers.
+- **Polyp:** PraNet benchmark split, assembled from Kvasir-SEG and CVC-ClinicDB for training/validation, with CVC-300, CVC-ColonDB and ETIS-LaribPolypDB as test domains.
 
 The Polyp training split contains 900 Kvasir-SEG and 550 CVC-ClinicDB images;
-validation uses 100 Kvasir-SEG and 62 CVC-ClinicDB images. The PraNet package
-provides the split directories and file lists used by this recipe.
+validation uses 100 Kvasir-SEG and 62 CVC-ClinicDB images. The benchmark split
+provides the directory structure and file lists used by this recipe.
 
 ## Configuration
 
