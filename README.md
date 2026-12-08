@@ -39,8 +39,6 @@ contain `vision_transformer.py`. The DINO encoder is used only during training.
 
 ## Datasets
 
-Prepare the datasets as described in [docs/DATASETS.md](docs/DATASETS.md).
-
 | Dataset | Training data | Target domains | Input |
 |---|---|---|---|
 | Fundus | ORIGA | BinRushed, Drishti-GS, Magrabia, REFUGE | RGB, 256 x 256 |
